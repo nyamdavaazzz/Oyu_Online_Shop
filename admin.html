@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <title>Админ - Мини дэлгүүр</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Админ талбар</h1>
+    <a href="index.html">Хэрэглэгч тал</a>
+  </header>
+
+  <main>
+    <div id="loginDiv">
+      <h2>Нэвтрэх</h2>
+      <input type="text" id="adminUser" placeholder="Нэвтрэх нэр">
+      <input type="password" id="adminPass" placeholder="Нууц үг">
+      <button onclick="loginAdmin()">Нэвтрэх</button>
+      <p id="loginMsg" style="color:red"></p>
+    </div>
+
+    <div id="adminDiv" style="display:none">
+      <h2>Бараа нэмэх</h2>
+      <form id="addProductForm">
+        <input type="text" id="productName" placeholder="Барааны нэр" required>
+        <input type="number" id="productPrice" placeholder="Үнэ" required>
+        <input type="file" id="productImages" accept="image/*" multiple required>
+        <button type="submit">Бараа нэмэх</button>
+      </form>
+
+      <h2>Бараанууд</h2>
+      <div id="admin-product-list" class="products"></div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
